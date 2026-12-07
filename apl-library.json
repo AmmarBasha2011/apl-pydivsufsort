@@ -2,7 +2,7 @@
   "name": "pydivsufsort",
   "package": "pydivsufsort",
   "version": "1.0.0",
-  "title": "مكتبة pydivsufsort — مكتبة pydivsufsort للغة APL للغة APL",
+  "title": "مكتبة pydivsufsort للغة APL",
   "description": "مكتبة pydivsufsort للغة APL. كلمات عربية للغة APL تلف حزمة pydivsufsort.",
   "entry": "pydivsufsort_funcs.py",
   "license": "PSF-2.0",
